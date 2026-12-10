@@ -136,7 +136,7 @@
       <div class="w-full max-w-[1380px] mb-2 flex flex-wrap items-center justify-between gap-2 bg-slate-900/90 border border-slate-800 px-3 py-1.5 rounded-lg text-xs">
         <div class="flex items-center gap-2">
           <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-          <span id="statusGuide" class="text-slate-300">操作提示：點擊任一元件端子（螺絲孔）作為起點，再點擊目標端子完成連線；主線路走在灰色區域、控制線路走在紅色區域，嚴格避開元件本體。</span>
+          <span id="statusGuide" class="text-slate-300">操作提示：點擊任一元件端子（螺絲孔）作為起點，再點擊目標端子完成連線。</span>
         </div>
         <div class="flex items-center gap-3 text-slate-400">
           <span>已連接導線：<strong id="wireCount" class="text-white">0</strong> 條</span>
@@ -261,8 +261,8 @@
               <rect x="35" y="0" width="90" height="215" rx="4" fill="#111827" />
               <rect x="0" y="32" width="164" height="175" rx="4" fill="#18181b" />
               <rect x="4" y="62" width="122" height="114" fill="#e5e7eb" />
-              <text x="66" y="25" text-anchor="middle" fill="#facc15" font-size="10" font-weight="bold">A1</text>
-              <text x="98" y="25" text-anchor="middle" fill="#facc15" font-size="10" font-weight="bold">A2</text>
+              <text x="64" y="30" text-anchor="middle" fill="#facc15" font-size="9.5" font-weight="bold">A1</text>
+              <text x="96" y="30" text-anchor="middle" fill="#facc15" font-size="9.5" font-weight="bold">A2</text>
               <text x="24" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">1L1</text>
               <text x="65" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">3L2</text>
               <text x="106" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">5L3</text>
@@ -283,8 +283,8 @@
               <rect x="35" y="0" width="90" height="215" rx="4" fill="#111827" />
               <rect x="0" y="32" width="164" height="175" rx="4" fill="#18181b" />
               <rect x="4" y="62" width="122" height="114" fill="#e5e7eb" />
-              <text x="66" y="25" text-anchor="middle" fill="#facc15" font-size="10" font-weight="bold">A1</text>
-              <text x="98" y="25" text-anchor="middle" fill="#facc15" font-size="10" font-weight="bold">A2</text>
+              <text x="64" y="30" text-anchor="middle" fill="#facc15" font-size="9.5" font-weight="bold">A1</text>
+              <text x="96" y="30" text-anchor="middle" fill="#facc15" font-size="9.5" font-weight="bold">A2</text>
               <text x="24" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">1L1</text>
               <text x="65" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">3L2</text>
               <text x="106" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">5L3</text>
@@ -322,82 +322,16 @@
 
             <!-- 8. 底部 TB2 (5P 馬達與接地端子台) -->
             <g transform="translate(28, 730)">
-              <rect x="0" y="0" width="250" height="80" rx="3" fill="#cbd5e1" stroke="#64748b" />
-              <rect x="18" y="3" width="214" height="74" fill="#18181b" />
-              <rect x="18" y="37" width="214" height="6" fill="#09090b" />
-              <g fill="#facc15" font-size="11" font-weight="bold" text-anchor="middle">
-                <text x="42" y="33">R1</text>
-                <text x="84" y="33">R2</text>
-                <text x="126" y="33">S1</text>
-                <text x="168" y="33">S2</text>
-                <text x="210" y="33">PE</text>
-              </g>
-              <text x="125" y="96" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="bold">TB2 (電動機與 PE 端子台)</text>
-            </g>
-
-            <!-- 9. 底部接地銅板 (Ground Busbar) 與箱體接地螺絲 -->
-            <g transform="translate(348, 740)">
-              <rect x="0" y="0" width="40" height="80" rx="3" fill="#09090b" />
-              <rect x="180" y="0" width="40" height="80" rx="3" fill="#09090b" />
-              <rect x="6" y="8" width="208" height="30" rx="4" fill="#eab308" stroke="#a16207" />
-              <circle cx="20" cy="23" r="6" fill="#94a3b8" />
-              <circle cx="200" cy="23" r="6" fill="#94a3b8" />
-              <text x="110" y="94" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="bold">箱內接地銅板 (E)</text>
-            </g>
-
-            <g transform="translate(218, 455)">
-              <text x="80" y="-12" text-anchor="middle" fill="#1e293b" font-size="15" font-weight="bold">MCR (反轉接觸器)</text>
-              <rect x="35" y="0" width="90" height="215" rx="4" fill="#111827" />
-              <rect x="0" y="32" width="164" height="175" rx="4" fill="#18181b" />
-              <rect x="4" y="62" width="122" height="114" fill="#e5e7eb" />
-              <text x="66" y="25" text-anchor="middle" fill="#facc15" font-size="10" font-weight="bold">A1</text>
-              <text x="98" y="25" text-anchor="middle" fill="#facc15" font-size="10" font-weight="bold">A2</text>
-              <text x="24" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">1L1</text>
-              <text x="65" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">3L2</text>
-              <text x="106" y="76" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">5L3</text>
-              <text x="24" y="170" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">2T1</text>
-              <text x="65" y="170" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">4T2</text>
-              <text x="106" y="170" text-anchor="middle" fill="#65a30d" font-size="11" font-weight="bold">6T3</text>
-              <text x="145" y="66" text-anchor="middle" fill="#d946ef" font-size="8.5" font-weight="bold">13NO</text>
-              <text x="145" y="102" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-weight="bold">21NC</text>
-              <text x="145" y="144" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-weight="bold">22NC</text>
-              <text x="145" y="182" text-anchor="middle" fill="#d946ef" font-size="8.5" font-weight="bold">14NO</text>
-              <rect x="48" y="92" width="46" height="54" rx="3" fill="#1f2937" />
-              <rect x="62" y="102" width="18" height="34" fill="#09090b" />
-            </g>
-
-            <!-- 6. 三個 11支腳繼電器座 X1, X2, X3 -->
-            <g id="relayBases"></g>
-
-            <!-- 7. 右側 A~G 7P 過門端子台 -->
-            <g transform="translate(908, 498)">
-              <text x="42" y="-12" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="bold">過門端子台</text>
-              <rect x="0" y="0" width="84" height="264" rx="3" fill="#cbd5e1" stroke="#64748b" />
-              <rect x="3" y="12" width="78" height="240" fill="#18181b" />
-              <rect x="31" y="12" width="22" height="240" fill="#09090b" />
-              <g fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">
-                <text x="42" y="34">A</text>
-                <text x="42" y="68">B</text>
-                <text x="42" y="102">C</text>
-                <text x="42" y="136">D</text>
-                <text x="42" y="170">E</text>
-                <text x="42" y="204">F</text>
-                <text x="42" y="238">G</text>
-              </g>
-            </g>
-
-            <!-- 8. 底部 TB2 (5P 馬達與接地端子台) -->
-            <g transform="translate(28, 730)">
               <text x="125" y="-8" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="bold">TB2 (電動機與 PE 端子台)</text>
               <rect x="0" y="0" width="250" height="80" rx="3" fill="#cbd5e1" stroke="#64748b" />
               <rect x="18" y="3" width="214" height="74" fill="#18181b" />
               <rect x="18" y="37" width="214" height="6" fill="#09090b" />
-              <g fill="#facc15" font-size="11" font-weight="bold" text-anchor="middle">
-                <text x="42" y="33">R1</text>
-                <text x="84" y="33">R2</text>
-                <text x="126" y="33">S1</text>
-                <text x="168" y="33">S2</text>
-                <text x="210" y="33">PE</text>
+              <g fill="#facc15" font-size="10.5" font-weight="bold" text-anchor="middle">
+                <text x="42" y="34">R1</text>
+                <text x="84" y="34">R2</text>
+                <text x="126" y="34">S1</text>
+                <text x="168" y="34">S2</text>
+                <text x="210" y="34">PE</text>
               </g>
             </g>
 
@@ -486,10 +420,9 @@
 
       <div id="diagnosticContent" class="p-3.5 overflow-y-auto flex-1 space-y-3 text-xs">
         <div id="summaryBanner" class="bg-slate-900/80 border border-slate-700 rounded-lg p-3 text-slate-300 space-y-1.5 leading-relaxed">
-          <p class="font-bold text-amber-400">💡 配線規則與判分說明：</p>
-          <p>1. <strong class="text-white">線路路徑位置規範</strong>：主線路請走在灰色區域、控制線路請走在紅色區域；上方連接點直線向上引出、下方連接點直線向下引出，過門端子台器具板側向左、面板側向右引出，絕不跨越元件。</p>
-          <p>2. <strong class="text-white">圖論連通分量批改</strong>：同一節點內不論並接順序，只要全部連通且無跨節點短路，點擊上方「檢查配線 (批改)」即判定通過。</p>
-          <p>3. 器具板與面板元件須透過右側 <strong class="text-sky-400">A ~ G 過門端子台</strong> 進行跨區轉接。</p>
+          <p class="font-bold text-amber-400">💡 判斷說明：</p>
+          <p>1. <strong class="text-white">圖論連通分量批改</strong>：同一節點內不論並接順序，只要全部連通且無跨節點短路，點擊上方「檢查配線 (批改)」即判定通過。</p>
+          <p>2. 器具板與面板元件須透過右側 <strong class="text-sky-400">A ~ G 過門端子台</strong> 進行跨區轉接。</p>
         </div>
 
         <!-- 迴路清單預覽 -->
@@ -514,7 +447,7 @@
               <button id="btnSchemZoomOut" class="px-2.5 py-1.5 hover:bg-slate-700 text-slate-200 font-bold" title="縮小">－</button>
               <span id="schemZoomLabel" class="px-2 py-1 text-slate-300 font-mono">100%</span>
               <button id="btnSchemZoomIn" class="px-2.5 py-1.5 hover:bg-slate-700 text-slate-200 font-bold" title="放大">＋</button>
-              <button id="btnSchemReset" class="px-2 py-1.5 hover:bg-slate-700 text-amber-300 border-l border-slate-700" title="重置比例與位置">重置</button>
+              <button id="btnSchemReset" class="px-2.5 py-1.5 hover:bg-slate-700 text-amber-300 border-l border-slate-700" title="重置比例與位置">重置</button>
             </div>
 
             <!-- 互動模式：拖曳檢視 vs 考場螢光筆劃線標記 -->
@@ -581,9 +514,9 @@
     function renderRelayBasesSVG() {
       const container = document.getElementById('relayBases');
       const relays = [
-        { name: 'X1 繼電器座', x: 416, y: 498 },
-        { name: 'X2 繼電器座', x: 556, y: 498 },
-        { name: 'X3 繼電器座', x: 696, y: 498 }
+        { code: 'X1', name: 'X1 繼電器座', x: 416, y: 498 },
+        { code: 'X2', name: 'X2 繼電器座', x: 556, y: 498 },
+        { code: 'X3', name: 'X3 繼電器座', x: 696, y: 498 }
       ];
 
       let html = '';
@@ -595,6 +528,7 @@
             <polygon points="48,148 80,148 74,156 54,156" fill="#ea580c" />
             <circle cx="64" cy="74" r="34" fill="#27272a" stroke="#52525b" stroke-width="2" />
             <circle cx="64" cy="74" r="11" fill="#09090b" stroke="#71717a" stroke-width="1.5" />
+            <text x="64" y="78" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="bold">${r.code}</text>
             <g fill="#e2e8f0" font-size="10" font-weight="bold" text-anchor="middle">
               <text x="18" y="34">10</text>
               <text x="48" y="34">11</text>
@@ -616,7 +550,7 @@
       container.innerHTML = html;
     }
 
-    // 2. 定義畫布上所有可互動接線端子
+    // 2. 定義畫布上所有可互動接線端子（1,3,11=COM；4,6,9=NO；5,7,8=NC）
     const TERMINALS = [
       // --- TB1 (2P 電源輸入) ---
       { id: 'TB1_L_IN',  label: 'TB1 - L (電源上)', x: 83,  y: 44,  type: 'brass', group: 'power' },
@@ -681,11 +615,11 @@
       { id: 'X1_11', label: 'X1 - 11 (COM)',  x: 464, y: 514, type: 'silver', group: 'control' },
       { id: 'X1_1',  label: 'X1 - 1 (COM)',   x: 496, y: 514, type: 'silver', group: 'control' },
       { id: 'X1_2',  label: 'X1 - 2 (線圈+)', x: 526, y: 514, type: 'silver', group: 'control' },
-      { id: 'X1_9',  label: 'X1 - 9 (NC)',    x: 430, y: 544, type: 'silver', group: 'control' },
-      { id: 'X1_3',  label: 'X1 - 3 (NO)',    x: 530, y: 544, type: 'silver', group: 'control' },
-      { id: 'X1_4',  label: 'X1 - 4 (NC)',    x: 530, y: 598, type: 'silver', group: 'control' },
-      { id: 'X1_8',  label: 'X1 - 8 (NO)',    x: 434, y: 630, type: 'silver', group: 'control' },
-      { id: 'X1_7',  label: 'X1 - 7 (COM)',   x: 464, y: 630, type: 'silver', group: 'control' },
+      { id: 'X1_9',  label: 'X1 - 9 (NO)',    x: 430, y: 544, type: 'silver', group: 'control' },
+      { id: 'X1_3',  label: 'X1 - 3 (COM)',   x: 530, y: 544, type: 'silver', group: 'control' },
+      { id: 'X1_4',  label: 'X1 - 4 (NO)',    x: 530, y: 598, type: 'silver', group: 'control' },
+      { id: 'X1_8',  label: 'X1 - 8 (NC)',    x: 434, y: 630, type: 'silver', group: 'control' },
+      { id: 'X1_7',  label: 'X1 - 7 (NC)',    x: 464, y: 630, type: 'silver', group: 'control' },
       { id: 'X1_6',  label: 'X1 - 6 (NO)',    x: 496, y: 630, type: 'silver', group: 'control' },
       { id: 'X1_5',  label: 'X1 - 5 (NC)',    x: 526, y: 630, type: 'silver', group: 'control' },
 
@@ -694,11 +628,11 @@
       { id: 'X2_11', label: 'X2 - 11 (COM)',  x: 604, y: 514, type: 'silver', group: 'control' },
       { id: 'X2_1',  label: 'X2 - 1 (COM)',   x: 636, y: 514, type: 'silver', group: 'control' },
       { id: 'X2_2',  label: 'X2 - 2 (線圈+)', x: 666, y: 514, type: 'silver', group: 'control' },
-      { id: 'X2_9',  label: 'X2 - 9 (NC)',    x: 570, y: 544, type: 'silver', group: 'control' },
-      { id: 'X2_3',  label: 'X2 - 3 (NO)',    x: 670, y: 544, type: 'silver', group: 'control' },
-      { id: 'X2_4',  label: 'X2 - 4 (NC)',    x: 670, y: 598, type: 'silver', group: 'control' },
-      { id: 'X2_8',  label: 'X2 - 8 (NO)',    x: 574, y: 630, type: 'silver', group: 'control' },
-      { id: 'X2_7',  label: 'X2 - 7 (COM)',   x: 604, y: 630, type: 'silver', group: 'control' },
+      { id: 'X2_9',  label: 'X2 - 9 (NO)',    x: 570, y: 544, type: 'silver', group: 'control' },
+      { id: 'X2_3',  label: 'X2 - 3 (COM)',   x: 670, y: 544, type: 'silver', group: 'control' },
+      { id: 'X2_4',  label: 'X2 - 4 (NO)',    x: 670, y: 598, type: 'silver', group: 'control' },
+      { id: 'X2_8',  label: 'X2 - 8 (NC)',    x: 574, y: 630, type: 'silver', group: 'control' },
+      { id: 'X2_7',  label: 'X2 - 7 (NC)',    x: 604, y: 630, type: 'silver', group: 'control' },
       { id: 'X2_6',  label: 'X2 - 6 (NO)',    x: 636, y: 630, type: 'silver', group: 'control' },
       { id: 'X2_5',  label: 'X2 - 5 (NC)',    x: 666, y: 630, type: 'silver', group: 'control' },
 
@@ -707,11 +641,11 @@
       { id: 'X3_11', label: 'X3 - 11 (COM)',  x: 744, y: 514, type: 'silver', group: 'control' },
       { id: 'X3_1',  label: 'X3 - 1 (COM)',   x: 776, y: 514, type: 'silver', group: 'control' },
       { id: 'X3_2',  label: 'X3 - 2 (線圈+)', x: 806, y: 514, type: 'silver', group: 'control' },
-      { id: 'X3_9',  label: 'X3 - 9 (NC)',    x: 710, y: 544, type: 'silver', group: 'control' },
-      { id: 'X3_3',  label: 'X3 - 3 (NO)',    x: 810, y: 544, type: 'silver', group: 'control' },
-      { id: 'X3_4',  label: 'X3 - 4 (NC)',    x: 810, y: 598, type: 'silver', group: 'control' },
-      { id: 'X3_8',  label: 'X3 - 8 (NO)',    x: 714, y: 630, type: 'silver', group: 'control' },
-      { id: 'X3_7',  label: 'X3 - 7 (COM)',   x: 744, y: 630, type: 'silver', group: 'control' },
+      { id: 'X3_9',  label: 'X3 - 9 (NO)',    x: 710, y: 544, type: 'silver', group: 'control' },
+      { id: 'X3_3',  label: 'X3 - 3 (COM)',   x: 810, y: 544, type: 'silver', group: 'control' },
+      { id: 'X3_4',  label: 'X3 - 4 (NO)',    x: 810, y: 598, type: 'silver', group: 'control' },
+      { id: 'X3_8',  label: 'X3 - 8 (NC)',    x: 714, y: 630, type: 'silver', group: 'control' },
+      { id: 'X3_7',  label: 'X3 - 7 (NC)',    x: 744, y: 630, type: 'silver', group: 'control' },
       { id: 'X3_6',  label: 'X3 - 6 (NO)',    x: 776, y: 630, type: 'silver', group: 'control' },
       { id: 'X3_5',  label: 'X3 - 5 (NC)',    x: 806, y: 630, type: 'silver', group: 'control' },
 
@@ -1174,7 +1108,7 @@
       }
       selectedTerminalId = null;
       previewWire.setAttribute('display', 'none');
-      document.getElementById('statusGuide').textContent = '操作提示：點擊任一元件端子（螺絲孔）作為起點，再點擊目標端子完成連線；主線路走在灰色區域、控制線路走在紅色區域，嚴格避開元件本體。';
+      document.getElementById('statusGuide').textContent = '操作提示：點擊任一元件端子（螺絲孔）作為起點，再點擊目標端子完成連線。';
     }
 
     /**
@@ -1251,20 +1185,11 @@
       if (x >= 995 && x <= 1068 && y >= 780 && y <= 818) return true;
       if (x >= 1042 && x <= 1068 && y >= 405 && y <= 815) return true;
       if (x >= 1042 && x <= 1295 && y >= 405 && y <= 445) return true;
-      // 走線位置_2.png 新增：PB1 與 EMS 之間垂直向下並向右折轉至 EMS 下方的紅色通道
       if (x >= 1174 && x <= 1194 && y >= 415 && y <= 575) return true;
       if (x >= 1174 && x <= 1290 && y >= 554 && y <= 576) return true;
       return false;
     }
 
-    /**
-     * 嚴格方向性引出節點計算 (Mandatory Directional Exit)
-     * - 元件上方側連接點：直線向上垂直引出至元件上方外緣走廊 (axis: 'V')
-     * - 元件下方側連接點：直線向下垂直引出至元件下方外緣走廊 (axis: 'V')
-     * - 過門端子台器具板側：直線向左水平引出 (axis: 'H')
-     * - 過門端子台面板側：直線向右水平引出 (axis: 'H')
-     * - 側面端子（如 X1/X2/X3 腳位 3、4、9）：先直線水平引出至元件側邊外緣縫隙，再垂直繞行至上方／下方紅色走廊，絕不跨越任何元件本體！
-     */
     function getTerminalExitPlan(tid, x, y, trackOffset = 0) {
       if (!tid) {
         return {
@@ -1282,23 +1207,17 @@
       let gx = Math.round(x / GRID_STEP);
       let gy = Math.round(y / GRID_STEP);
 
-      // 1. TB1 上方/下方
       if (tid.startsWith('TB1_')) {
         const ey = y > 65 ? 120 : 10;
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
         gy = Math.round(ey / GRID_STEP);
-      }
-      // 2. NFB 上方/下方
-      else if (tid.startsWith('NFB_')) {
+      } else if (tid.startsWith('NFB_')) {
         const ey = y < 250 ? 130 : 410;
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
         gy = Math.round(ey / GRID_STEP);
-      }
-      // 3. TH-RY 側面 (95/96/97/98) 與主接點上方/下方
-      else if (tid === 'TH_95') {
-        // TH-RY(95) 先水平向左引出至 TH-RY 下方左側空隙 (x≈380, 避開 97 端子與 TH-RY 本體) 後直線向下方走線
+      } else if (tid === 'TH_95') {
         const leftGapX = 380;
         const downY = clampY(370 + trackOffset);
         exitPts = [
@@ -1322,9 +1241,7 @@
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
         gy = Math.round(ey / GRID_STEP);
-      }
-      // 4. F1 / F2 上方與下方
-      else if (tid.endsWith('_IN') && (tid.startsWith('F1') || tid.startsWith('F2'))) {
+      } else if (tid.endsWith('_IN') && (tid.startsWith('F1') || tid.startsWith('F2'))) {
         const ey = clampY(140 + trackOffset);
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
@@ -1334,9 +1251,7 @@
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
         gy = Math.round(ey / GRID_STEP);
-      }
-      // 5. MCF / MCR 線圈 A1/A2 (上方直線向上)、主接點上方 (直線向上)、主接點下方 (直線向下)、右側輔助接點 (直線向右至側面垂直縫隙)
-      else if (tid.endsWith('_A1') || tid.endsWith('_A2')) {
+      } else if (tid.endsWith('_A1') || tid.endsWith('_A2')) {
         const ey = clampY(430 + trackOffset);
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
@@ -1361,14 +1276,7 @@
         exitPts = [{ x: ex, y }];
         gx = Math.round(ex / GRID_STEP);
         gy = Math.round(y / GRID_STEP);
-      }
-      // 6. X1 / X2 / X3 繼電器座：
-      //    - 上排腳位 (10, 11, 1, 2, y=514)：直線向上引出至上方紅色走廊 (y=440)
-      //    - 下排腳位 (8, 7, 6, 5, y=630)：直線向下引出至下方紅色走廊 (y=680)
-      //    - 左側腳位 (9, y=544)：直線向左引出至左側垂直縫隙 (x - 30)
-      //    - 右側腳位 3 (y=544)：先直線向右引出至右側垂直縫隙 (x + 20)，再垂直向上進入上方紅色走廊 (y=430)
-      //    - 右側腳位 4 (y=598)：先直線向右引出至右側垂直縫隙 (x + 20)，再垂直向下進入下方紅色走廊 (y=680)，避開 X1/X2/X3 本體！
-      else if (tid.startsWith('X1_') || tid.startsWith('X2_') || tid.startsWith('X3_')) {
+      } else if (tid.startsWith('X1_') || tid.startsWith('X2_') || tid.startsWith('X3_')) {
         if (y <= 520) {
           const ey = clampY(440 + trackOffset);
           exitPts = [{ x, y: ey }];
@@ -1385,7 +1293,6 @@
           gx = Math.round(ex / GRID_STEP);
           gy = Math.round(y / GRID_STEP);
         } else if (tid.endsWith('_4')) {
-          // 腳位 4：先水平向右出元件外緣至相鄰繼電器縫隙 (X1->550, X2->690, X3->830)，再垂直向下進入下方紅色走廊
           const gapX = snap(x + 20);
           const bottomCorridorY = clampY(680 + trackOffset);
           exitPts = [
@@ -1395,7 +1302,6 @@
           gx = Math.round(gapX / GRID_STEP);
           gy = Math.round(bottomCorridorY / GRID_STEP);
         } else {
-          // 腳位 3：先水平向右出元件外緣至相鄰繼電器縫隙 (X1->550, X2->690, X3->830)，再垂直向上進入上方紅色走廊
           const gapX = snap(x + 20);
           const topCorridorY = clampY(430 + trackOffset);
           exitPts = [
@@ -1405,30 +1311,22 @@
           gx = Math.round(gapX / GRID_STEP);
           gy = Math.round(topCorridorY / GRID_STEP);
         }
-      }
-      // 7. 過門端子台 (A~G)：器具板側直線向左引出，面板側直線向右引出
-      else if (tid.startsWith('TB_')) {
+      } else if (tid.startsWith('TB_')) {
         const ex = tid.endsWith('_L') ? clampX(870 + trackOffset) : clampX(1010 + trackOffset);
         exitPts = [{ x: ex, y }];
         gx = Math.round(ex / GRID_STEP);
         gy = Math.round(y / GRID_STEP);
-      }
-      // 8. TB2 端子台：上方連接點直線向上引出
-      else if (tid.startsWith('TB2_')) {
+      } else if (tid.startsWith('TB2_')) {
         const ey = clampY(710 + trackOffset);
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
         gy = Math.round(ey / GRID_STEP);
-      }
-      // 9. 接地銅板：上方連接點直線向上引出
-      else if (tid.startsWith('GND_BUS')) {
+      } else if (tid.startsWith('GND_BUS')) {
         const ey = clampY(710 + trackOffset);
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
         gy = Math.round(ey / GRID_STEP);
-      }
-      // 10. 面板區元件 (PL1, PL2 下方直線向下；PB1, EMS_11/12 上方直線向上；EMS 下方 X2/24/23/X1 直線向下)
-      else if (tid.startsWith('PL1_') || tid.startsWith('PL2_')) {
+      } else if (tid.startsWith('PL1_') || tid.startsWith('PL2_')) {
         const ey = clampY(420 + trackOffset);
         exitPts = [{ x, y: ey }];
         gx = Math.round(x / GRID_STEP);
@@ -1498,7 +1396,6 @@
           const nr = curr.r + dirs[d].dr;
           const nc = curr.c + dirs[d].dc;
           if (nr <= 0 || nr >= GRID_ROWS - 1 || nc <= 0 || nc >= GRID_COLS - 1) continue;
-          // 嚴格禁止跨越任何元件硬性禁區
           if (STATIC_BLOCKED_GRID[nr][nc] === 1) continue;
 
           const wx = nc * GRID_STEP;
@@ -1737,7 +1634,6 @@
         let status = 'missing';
         let customDetailMsg = '';
 
-        // 接地保護迴路專屬規則檢查：TB2-PE 與箱體接地螺絲須分別單獨接於接地銅板-2、3、4 其中不同兩點
         if (net.id === 'NET_GROUND') {
           const validBusPins = ['GND_BUS_2', 'GND_BUS_3', 'GND_BUS_4'];
           const gndWires = wires.filter(w =>
@@ -2001,7 +1897,6 @@
         zoomLabel.textContent = `${Math.round(scale * 100)}%`;
       }
 
-      // 初始化畫布解析度並依視窗大小自適應初始縮放比
       function fitSchematicToViewport() {
         if (!img.naturalWidth || !img.naturalHeight) return;
         if (markCanvas.width !== img.naturalWidth || markCanvas.height !== img.naturalHeight) {
@@ -2024,7 +1919,6 @@
         fitSchematicToViewport();
       }
 
-      // 縮放按鈕
       document.getElementById('btnSchemZoomIn').addEventListener('click', () => {
         scale = Math.min(2.5, +(scale + 0.15).toFixed(2));
         applyTransform();
@@ -2035,7 +1929,6 @@
       });
       document.getElementById('btnSchemReset').addEventListener('click', fitSchematicToViewport);
 
-      // 滑鼠滾輪縮放
       viewport.addEventListener('wheel', (e) => {
         e.preventDefault();
         const delta = e.deltaY < 0 ? 0.1 : -0.1;
@@ -2043,7 +1936,6 @@
         applyTransform();
       }, { passive: false });
 
-      // 模式切換：拖曳檢視 vs 考場劃線標記
       btnPan.addEventListener('click', () => {
         isDrawMode = false;
         btnPan.className = 'px-2.5 py-1.5 rounded-lg bg-indigo-600 text-white font-semibold flex items-center gap-1 transition';
@@ -2062,7 +1954,6 @@
         viewport.style.cursor = 'crosshair';
       });
 
-      // 螢光筆顏色切換
       document.querySelectorAll('.schem-pen-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.schem-pen-btn').forEach(b => b.classList.remove('ring-2', 'ring-white'));
@@ -2071,12 +1962,10 @@
         });
       });
 
-      // 清除螢光筆筆跡
       document.getElementById('btnClearSchemCanvas').addEventListener('click', () => {
         ctx.clearRect(0, 0, markCanvas.width, markCanvas.height);
       });
 
-      // 視口拖曳平移邏輯
       viewport.addEventListener('pointerdown', (e) => {
         if (isDrawMode) return;
         isPanning = true;
@@ -2099,7 +1988,6 @@
         }
       });
 
-      // 螢光筆塗鴉邏輯 (座標自動換算為原圖解析度，縮放不偏移)
       function getCanvasCoords(e) {
         const rect = markCanvas.getBoundingClientRect();
         const scaleX = markCanvas.width / rect.width;
@@ -2139,7 +2027,6 @@
         isDrawingStroke = false;
       });
 
-      // 每次開啟視窗時自動調整最佳視野
       return { fitSchematicToViewport };
     }
 
@@ -2155,7 +2042,6 @@
           checkWiring();
         });
       }
-      // 顯示/隱藏線路路徑位置（預設不顯示，點擊後顯示）
       const btnZones = document.getElementById('btnToggleZones');
       const corridorLayer = document.getElementById('corridorGuideLayer');
       let showZones = false;
@@ -2167,7 +2053,6 @@
         });
       }
 
-      // 對照電路圖 開關
       const drawer = document.getElementById('schematicDrawer');
       document.getElementById('btnToggleSchematic')?.addEventListener('click', () => {
         drawer.classList.remove('hidden');
@@ -2182,7 +2067,6 @@
         if (e.target === drawer) drawer.classList.add('hidden');
       });
 
-      // 復原上一條導線
       document.getElementById('btnUndo')?.addEventListener('click', () => {
         if (wires.length > 0) {
           wires.pop();
@@ -2192,7 +2076,6 @@
         }
       });
 
-      // 清除全部導線
       const confirmModal = document.getElementById('confirmModal');
       document.getElementById('btnClear')?.addEventListener('click', () => {
         if (wires.length === 0) return;
@@ -2214,7 +2097,6 @@
         confirmModal.classList.add('hidden');
       });
 
-      // 線色按鈕切換
       document.querySelectorAll('.color-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.color-btn').forEach(b => b.classList.remove('ring-2', 'ring-amber-400', 'text-white'));
@@ -2223,14 +2105,12 @@
         });
       });
 
-      // 四階段教學示範按鈕
       document.getElementById('btnDemo1')?.addEventListener('click', () => applyDemoStage(1));
       document.getElementById('btnDemo2')?.addEventListener('click', () => applyDemoStage(2));
       document.getElementById('btnDemo3')?.addEventListener('click', () => applyDemoStage(3));
       document.getElementById('btnDemo4')?.addEventListener('click', () => applyDemoStage(4));
     }
 
-    // 啟動初始化
     window.addEventListener('DOMContentLoaded', () => {
       renderRelayBasesSVG();
       initTerminals();
